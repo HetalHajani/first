@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <!-- Outer circle glow -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M36,36m-34,0a34,34 0,1 1,68 0a34,34 0,1 1,-68 0" />
+
+    <!-- Inner circle -->
+    <path
+        android:fillColor="#16162A"
+        android:pathData="M36,36m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+
+    <!-- Lumina star / diamond shape -->
+    <path
+        android:fillColor="#C9A84C"
+        android:pathData="M36,14 L40,32 L58,36 L40,40 L36,58 L32,40 L14,36 L32,32 Z" />
+
+    <!-- Center dot -->
+    <path
+        android:fillColor="#0D0D14"
+        android:pathData="M36,36m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+
+    <!-- Gold center dot -->
+    <path
+        android:fillColor="#E8C96A"
+        android:pathData="M36,36m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+
+</vector>
